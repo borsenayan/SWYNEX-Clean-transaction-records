@@ -1,0 +1,3 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYN-0201,2026-04-01,north ,home ,2,100,60,0
+SYN-0202,2026-04-02,East,ELECTRONICS,3,,60,0

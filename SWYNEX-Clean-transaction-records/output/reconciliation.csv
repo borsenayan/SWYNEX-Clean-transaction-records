@@ -1,0 +1,13 @@
+metric,value
+input_rows,525
+exact_duplicates_removed,25
+unique_rows_after_dedup,500
+quarantined_rows,17
+quarantined_invalid_date,10
+quarantined_missing_unit_price,8
+accepted_rows_in_clean_csv,483
+accepted_rows_returned_no_revenue,39
+accepted_rows_with_line_revenue,444
+total_line_revenue,699180
+duplicate_order_id_conflicts,0
+reconciles_input_eq_clean_plus_dup_plus_quarantine,True

@@ -1,0 +1,7 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYN-0001,2026-01-05,North,Office,2,100,60,0
+SYN-0002,2026-01-06,East,Home,0,100,60,0
+SYN-0003,2026-01-07,West,Home,-3,100,60,0
+SYN-0004,2026-01-08,South,Office,2,-50,60,0
+SYN-0005,2026-01-09,South,Office,2,100,60,2
+SYN-0006,2026-02-30,North,Home,1,100,60,0

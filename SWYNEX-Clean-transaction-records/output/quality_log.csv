@@ -1,0 +1,51 @@
+log_id,raw_row,order_id,issue_type,action,detail
+Q0001,5,ORD-0164,category_label,standardised,'home ' changed to 'Home'
+Q0002,37,ORD-0149,missing_unit_price,quarantined,date='2026-02-20' unit_price='' quantity='7' returned='0'
+Q0003,60,ORD-0004,exact_duplicate,removed,identical to raw_row 43; first copy kept
+Q0004,69,ORD-0141,category_label,standardised,'home ' changed to 'Home'
+Q0005,77,ORD-0018,invalid_date,quarantined,date='invalid-date' unit_price='80' quantity='6' returned='0'
+Q0006,84,ORD-0137,invalid_date,quarantined,date='invalid-date' unit_price='250' quantity='2' returned='0'
+Q0007,89,ORD-0002,missing_unit_price,quarantined,date='2026-04-19' unit_price='' quantity='6' returned='0'
+Q0008,102,ORD-0065,missing_unit_price,quarantined,date='2026-05-12' unit_price='' quantity='8' returned='0'
+Q0009,112,ORD-0154,invalid_date,quarantined,date='invalid-date' unit_price='900' quantity='6' returned='0'
+Q0010,122,ORD-0069,invalid_date,quarantined,date='invalid-date' unit_price='80' quantity='5' returned='0'
+Q0011,134,ORD-0001,invalid_date,quarantined,date='invalid-date' unit_price='250' quantity='6' returned='0'
+Q0012,137,ORD-0013,exact_duplicate,removed,identical to raw_row 73; first copy kept
+Q0013,138,ORD-0002,exact_duplicate,removed,identical to raw_row 89; first copy kept
+Q0014,146,ORD-0035,invalid_date,quarantined,date='invalid-date' unit_price='900' quantity='5' returned='0'
+Q0015,164,ORD-0118,category_label,standardised,'office ' changed to 'Office'
+Q0016,188,ORD-0001,exact_duplicate,removed,identical to raw_row 134; first copy kept
+Q0017,199,ORD-0003,category_label,standardised,'electronics ' changed to 'Electronics'
+Q0018,204,ORD-0052,invalid_date,quarantined,date='invalid-date' unit_price='250' quantity='8' returned='1'
+Q0019,207,ORD-0003,exact_duplicate,removed,identical to raw_row 199; first copy kept
+Q0020,219,ORD-0044,missing_unit_price,quarantined,date='2026-03-06' unit_price='' quantity='1' returned='0'
+Q0021,228,ORD-0007,exact_duplicate,removed,identical to raw_row 78; first copy kept
+Q0022,234,ORD-0016,exact_duplicate,removed,identical to raw_row 127; first copy kept
+Q0023,240,ORD-0024,exact_duplicate,removed,identical to raw_row 98; first copy kept
+Q0024,257,ORD-0086,invalid_date;missing_unit_price,quarantined,date='invalid-date' unit_price='' quantity='2' returned='0'
+Q0025,276,ORD-0011,exact_duplicate,removed,identical to raw_row 97; first copy kept
+Q0026,314,ORD-0012,exact_duplicate,removed,identical to raw_row 39; first copy kept
+Q0027,316,ORD-0009,exact_duplicate,removed,identical to raw_row 121; first copy kept
+Q0028,319,ORD-0026,category_label,standardised,'accessories ' changed to 'Accessories'
+Q0029,328,ORD-0008,exact_duplicate,removed,identical to raw_row 26; first copy kept
+Q0030,353,ORD-0103,invalid_date,quarantined,date='invalid-date' unit_price='80' quantity='1' returned='0'
+Q0031,356,ORD-0019,exact_duplicate,removed,identical to raw_row 51; first copy kept
+Q0032,370,ORD-0128,missing_unit_price,quarantined,date='2026-05-03' unit_price='' quantity='1' returned='0'
+Q0033,380,ORD-0049,category_label,standardised,'home ' changed to 'Home'
+Q0034,383,ORD-0018,exact_duplicate,removed,identical to raw_row 77; first copy kept
+Q0035,391,ORD-0107,missing_unit_price,quarantined,date='2026-05-22' unit_price='' quantity='8' returned='0'
+Q0036,397,ORD-0072,category_label,standardised,'home ' changed to 'Home'
+Q0037,400,ORD-0022,exact_duplicate,removed,identical to raw_row 237; first copy kept
+Q0038,401,ORD-0021,exact_duplicate,removed,identical to raw_row 324; first copy kept
+Q0039,408,ORD-0120,invalid_date,quarantined,date='invalid-date' unit_price='900' quantity='5' returned='0'
+Q0040,431,ORD-0006,exact_duplicate,removed,identical to raw_row 27; first copy kept
+Q0041,445,ORD-0023,missing_unit_price,quarantined,date='2026-04-10' unit_price='' quantity='5' returned='0'
+Q0042,452,ORD-0025,exact_duplicate,removed,identical to raw_row 318; first copy kept
+Q0043,464,ORD-0005,exact_duplicate,removed,identical to raw_row 376; first copy kept
+Q0044,466,ORD-0014,exact_duplicate,removed,identical to raw_row 13; first copy kept
+Q0045,468,ORD-0023,exact_duplicate,removed,identical to raw_row 445; first copy kept
+Q0046,471,ORD-0010,exact_duplicate,removed,identical to raw_row 453; first copy kept
+Q0047,479,ORD-0020,exact_duplicate,removed,identical to raw_row 196; first copy kept
+Q0048,495,ORD-0095,category_label,standardised,'home ' changed to 'Home'
+Q0049,502,ORD-0015,exact_duplicate,removed,identical to raw_row 2; first copy kept
+Q0050,524,ORD-0017,exact_duplicate,removed,identical to raw_row 488; first copy kept

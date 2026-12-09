@@ -1,0 +1,6 @@
+exit_code: 2
+--- stdout ---
+
+--- stderr ---
+ERROR: Input file is empty (0 bytes): /home/claude/SWYNEX-Clean-transaction-records/validation/test_inputs/synthetic_empty_file.csv
+

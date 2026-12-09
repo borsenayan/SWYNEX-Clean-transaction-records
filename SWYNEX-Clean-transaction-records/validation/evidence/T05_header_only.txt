@@ -1,0 +1,18 @@
+exit_code: 0
+--- stdout ---
+                                            metric value
+                                        input_rows     0
+                          exact_duplicates_removed     0
+                           unique_rows_after_dedup     0
+                                  quarantined_rows     0
+                          quarantined_invalid_date     0
+                    quarantined_missing_unit_price     0
+                        accepted_rows_in_clean_csv     0
+                 accepted_rows_returned_no_revenue     0
+                   accepted_rows_with_line_revenue     0
+                                total_line_revenue     0
+                      duplicate_order_id_conflicts     0
+reconciles_input_eq_clean_plus_dup_plus_quarantine  True
+
+--- stderr ---
+

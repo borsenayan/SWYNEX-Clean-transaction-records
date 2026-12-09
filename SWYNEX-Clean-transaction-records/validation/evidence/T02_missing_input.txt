@@ -1,0 +1,6 @@
+exit_code: 2
+--- stdout ---
+
+--- stderr ---
+ERROR: Input file not found: /tmp/tmpoe68uhf9/does-not-exist.csv
+

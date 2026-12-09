@@ -1,0 +1,22 @@
+exit_code: 0
+--- stdout ---
+                                            metric value
+                                        input_rows     5
+                          exact_duplicates_removed     1
+                           unique_rows_after_dedup     4
+                                  quarantined_rows     0
+                          quarantined_invalid_date     0
+                    quarantined_missing_unit_price     0
+                        accepted_rows_in_clean_csv     4
+                 accepted_rows_returned_no_revenue     0
+                   accepted_rows_with_line_revenue     4
+                                total_line_revenue   880
+                      duplicate_order_id_conflicts     2
+reconciles_input_eq_clean_plus_dup_plus_quarantine  True
+
+--- stderr ---
+
+log_id,raw_row,order_id,issue_type,action,detail
+Q0001,2,SYN-0101,exact_duplicate,removed,identical to raw_row 1; first copy kept
+Q0002,4,SYN-0103,duplicate_order_id_conflict,kept_flagged,"order_id shared by raw_rows [4, 5] with different content"
+Q0003,5,SYN-0103,duplicate_order_id_conflict,kept_flagged,"order_id shared by raw_rows [4, 5] with different content"
